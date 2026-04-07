@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="resources/css/styles.css">
+
+    <link rel="stylesheet" href="resources/css/queries.css">
+
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <title>My Food Project</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <img src="resources/img/logo.png" alt="logo-img">
+            </div>
+            <nav class="nav-bar">
+                <ul class="nav-items">
+                    <li><a href="#features-section">Food Delivery</a></li>
+                    <li><a href="#steps-section">How It Works</a></li>
+                    <li><a href="#cities-section">Our Cities</a></li>
+                    <li><a href="#plans-section">Sign Up</a></li>
+                </ul>
+            </nav>
+            <nav class="mobile-menu-bar">
+                <ion-icon name="menu" id="menu-icon"></ion-icon>
+                <div class="menu-bar">
+                    <ul class="menu-bar-items">
+                        <li><a href="#menu-section">Food Delivery</a></li>
+                        <li><a href="#steps-section">How It Works</a></li>
+                        <li><a href="#cities-section">Our Cities</a></li>
+                        <li><a href="#plans-section">Sign Up</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1><span>Goodbye Junk Food</span>Hello Super Healthy Food</h1>
+                    <div class="hero-btns">
+                        <a href="#plans-section" class="hungry-btn">I'm Hungry</a>
+                        <a href="#features-section" class="show-btn">Show me more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features-section" class="section">
+            <div class="title">
+                <h2>Get food fast &mdash; Not fast food</h2>
+                <p>Hello, we’re Omnifood, your new premium food delivery service. We know you’re always busy. No time for cooking. So let us take care of that, we’re really good at it, we promise!</p>
+            </div>
+            <div class="features grid-container" data-aos="fade-up" data-aos-duration="1500">
+                <div class="col-box">
+                    <ion-icon name="infinite-outline" class="ion-icon"></ion-icon>
+                    <h3>Up to 365 days/year</h3>
+                    <p>Never cook again! We really mean that. Our subscription plans include up to 365 days/year coverage. You can also choose to order more flexibly if that’s your style.</p>
+                </div>
+                <div class="col-box">
+                    <ion-icon name="alarm-outline" class="ion-icon"></ion-icon>
+                    <h3>Ready in 20 minutes</h3>
+                    <p>You’re only twenty minutes away from your delicious and super healthy meals delivered right to your home. We work with the best chefs in each town to ensure that you’re 100% happy.</p>
+                </div>
+                <div class="col-box">
+                    <ion-icon name="fast-food-outline" class="ion-icon"></ion-icon>
+                    <h3>100% organic</h3>
+                    <p>All our vegetables are fresh, organic and local. Animals are raised without added hormones or antibiotics. Good for your health, the environment, and it also tastes better!</p>
+                </div>
+                <div class="col-box">
+                    <ion-icon name="cart-outline" class="ion-icon"></ion-icon>
+                    <h3>Order Anything</h3>
+                    <p>We don’t limit your creativity, which means you can order whatever you feel like. You can also choose from our menu containing over 100 delicious meals. It’s up to you!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="menu-section">
+            <div id="menu-container" class="grid-container">
+                <!-- structre:
+                <div class="menu-item">
+                    <img src="path" alt="" class="item-img">
+                </div>
+                menu items redered from js -->
+            </div>
+        </section>
+
+        <section id="steps-section" class="section">
+            <div class="title">
+                <h2>How It Works</h2>
+            </div>
+            <div class="steps">
+                <div class="left" data-aos="flip-left" data-aos-duration="1000">
+                    <img src="resources/img/mobile-pic.png" alt="mobile-pic" loading="lazy" class="mobile-img">
+                </div>
+                <div class="right">
+                    <div class="work-steps">
+                        <p>1. Choose plan that fits best for your need and sign-up today</p>
+                        <p>2. Pay for the plan and download the app</p>
+                        <p>3. You are done,start ordering!!</p>
+                    </div>
+                    <div class="badges">
+                        <img src="resources/img/google-play.svg" alt="google play">
+                        <img src="resources/img/app-store.png" alt="app-store">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cities-section" class="section">
+            <div class="title">
+                <h2>We are Currently in these cities</h2>
+            </div>
+            <div id="city-container" class="grid-container" data-aos="fade-in" data-aos-duration="2000">
+                <!--<div class="city-box">
+                    <div class="city">
+                        <img src="${city.img}" alt="city-img" class='city-img'>
+                    </div>
+                    <div class="city-description">
+                        <p>${city.cityName}</p>
+                        <div>
+                            <ion-icon name="person-circle-outline"></ion-icon>
+                            <p>${city.users}+ Users</p>
+                        </div>
+                        <div>
+                            <ion-icon name="star"></ion-icon>
+                            <p>${city.chefs}+ Chefs</p>
+                        </div>
+                        <div>
+                            <ion-icon name="logo-twitter"></ion-icon>
+                            <p>${city.twitter}</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+
+        <section id="reviews-section" class="section">
+            <div class="title">
+                <h2>What Our Customers Say</h2>
+            </div>
+            <div id="reviews-container" class="grid-container" data-aos="slide-up" data-aos-duration="800">
+                <!-- reviews -->
+            </div>
+        </section>
+
+        <section class="section" id="plans-section">
+            <div class="title">
+                <h2>start eating healthy food today</h2>
+            </div>
+            <div id="plan-container" class="grid-container">
+                <div class="plan-box" data-aos="flip-right" data-aos-duration="1500">
+                    <div class="plan-type">
+                        <h3>premium</h3>
+                        <p class="plan-price"><span>$399</span>/month</p>
+                        <p class="plan-price-meal">That's only $13.3 per meal</p>
+                    </div>
+                    <div class="plan-benefits">
+                        <ul>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>1 meal every day</li>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>order 24 x 7</li>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>Access to newest creations</li>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>Free Delivery</li>
+                        </ul>
+                    </div>
+                    <div class="sign-up">
+                        <a href="#" class="sign-up-btn">sign up</a>
+                    </div>
+                </div>
+
+                <div class="plan-box" data-aos="flip-right" data-aos-duration="1500">
+                    <div class="plan-type">
+                        <h3>pro</h3>
+                        <p class="plan-price"><span>$199</span>/month</p>
+                        <p class="plan-price-meal">That's only $6.33 per meal</p>
+                    </div>
+                    <div class="plan-benefits">
+                        <ul>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>1 meal every day</li>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>order 24 x 7</li>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>Access to newest creations</li>
+                            <li><ion-icon name="close-outline"></ion-icon>Free Delivery</li>
+                        </ul>
+                    </div>
+                    <div class="sign-up">
+                        <a href="#" class="sign-up-btn">sign up</a>
+                    </div>
+                </div>
+
+                <div class="plan-box" data-aos="flip-right" data-aos-duration="1500">
+                    <div class="plan-type">
+                        <h3>starter</h3>
+                        <p class="plan-price"><span>$19</span>/meal</p>
+                    </div>
+                    <div class="plan-benefits">
+                        <ul>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>1 meal every day</li>
+                            <li><ion-icon name="checkmark-outline"></ion-icon>order 24 x 7</li>
+                            <li><ion-icon name="close-outline"></ion-icon>Access to newest creations</li>
+                            <li><ion-icon name="close-outline"></ion-icon>Free Delivery</li>
+                        </ul>
+                    </div>
+                    <div class="sign-up">
+                        <a href="#" class="sign-up-btn">sign up</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="form-section" class="section">
+            <div class="title">
+                <h2>we're happy to hear from you</h2>
+            </div>
+            <div class="form-container">
+                <form action="#" method="POST" class="feedback-form">
+                    <div>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div>
+                        <label for="phone">Ph.NO:</label>
+                        <input type="tel" id="phone">
+                    </div>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div>
+                        <label for="find-us">How did you find us ?</label>
+                        <select name="find-us" id="find-us">
+                            <option value="friends">Friends</option>
+                            <option value="search">Search Engine</option>
+                            <option value="social">Social Media</option>
+                            <option value="others">others</option>
+                        </select>
+                    </div>
+                    <div>
+                        <textarea name="feedback" id="feedback" placeholder="write your feedback..."></textarea>
+                    </div>
+                    <div>
+                        <a href="" class="submit-btn">Submit</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="tag">
+                <h2>Omnifood</h2>
+                <p>Food that feels like home, delivered with care.</p>
+                </div>
+            
+                <div>
+                    <ul class="quick-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features-section">About Us</a></li>
+                        <li><a href="#plans-section">Sign Up</a></li>
+                        <li><a href="#reviews-section">Reviews</a></li>
+                    </ul>
+            
+                </div>
+
+                <div>
+                    <ul class="social-links">
+                        <li><a target="_blank" href="https://www.facebook.com/venkatesh.poojari.9256" ><ion-icon name="logo-facebook" class="fb"></ion-icon></a></li>
+
+                        <li><a target="_blank" href="https://www.instagram.com/mr_yadav_06____/" ><ion-icon name="logo-instagram" class="insta"></ion-icon></a></li>
+
+                        <li><a target="_blank" href="https://www.linkedin.com/in/vinay-kavati-42b8a7394/"><ion-icon name="logo-linkedin" class="linked-in"></ion-icon></a></li>
+
+                        <li><a target="_blank" href="https://github.com/vinay-yadav-kavati" ><ion-icon name="logo-github" class="github"></ion-icon></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copy-right">
+                <p>&copy; 2026 @Omnifood.All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ion ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- animateonscroll:aos -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script>
+    AOS.init();
+    </script>
+
+    <!-- custom js -->
+    <script  src="resources/js/script.js"></script>
+</body>
+</html>
